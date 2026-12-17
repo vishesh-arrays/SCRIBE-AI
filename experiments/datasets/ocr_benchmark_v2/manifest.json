@@ -1,0 +1,1757 @@
+{
+    "dataset_name": "SCRIBE AI OCR Benchmark",
+    "dataset_version": "2.0",
+    "dataset_type": "controlled_degradation",
+    "source_dataset": "ocr_benchmark_v1",
+    "random_seed": 42,
+    "total_source_samples": 25,
+    "total_degraded_images": 125,
+    "degradations": {
+        "low_contrast": {
+            "contrast_factor": 0.35
+        },
+        "gaussian_noise": {
+            "noise_sigma": 18
+        },
+        "gaussian_blur": {
+            "blur_radius": 1.2
+        },
+        "low_resolution": {
+            "scale_factor": 0.35,
+            "resampling": "LANCZOS"
+        },
+        "combined": {
+            "contrast_factor": 0.45,
+            "noise_sigma": 12,
+            "blur_radius": 0.7,
+            "scale_factor": 0.5
+        }
+    },
+    "samples": [
+        {
+            "sample_id": "sample_001",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_001.png",
+            "degraded_image_filename": "sample_001_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_001_low_contrast.png",
+            "reference_text": "Optical character recognition converts printed text into digital information.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_002",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_002.png",
+            "degraded_image_filename": "sample_002_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_002_low_contrast.png",
+            "reference_text": "SCRIBE AI is designed to process documents and extract readable content.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_003",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_003.png",
+            "degraded_image_filename": "sample_003_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_003_low_contrast.png",
+            "reference_text": "Accurate text recognition is important for reliable document analysis.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_004",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_004.png",
+            "degraded_image_filename": "sample_004_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_004_low_contrast.png",
+            "reference_text": "A computer can identify letters, numbers, and punctuation in an image.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_005",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_005.png",
+            "degraded_image_filename": "sample_005_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_005_low_contrast.png",
+            "reference_text": "The quality of an image can influence the final recognition result.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_006",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_006.png",
+            "degraded_image_filename": "sample_006_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_006_low_contrast.png",
+            "reference_text": "Document processing begins with file detection and validation.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_007",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_007.png",
+            "degraded_image_filename": "sample_007_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_007_low_contrast.png",
+            "reference_text": "Image preprocessing can improve the quality of scanned documents.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_008",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_008.png",
+            "degraded_image_filename": "sample_008_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_008_low_contrast.png",
+            "reference_text": "OCR engines return text and may also provide confidence scores.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_009",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_009.png",
+            "degraded_image_filename": "sample_009_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_009_low_contrast.png",
+            "reference_text": "A benchmark helps compare different recognition systems fairly.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_010",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_010.png",
+            "degraded_image_filename": "sample_010_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_010_low_contrast.png",
+            "reference_text": "Every experiment should record its settings and results.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_011",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_011.png",
+            "degraded_image_filename": "sample_011_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_011_low_contrast.png",
+            "reference_text": "SCRIBE AI",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_012",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_012.png",
+            "degraded_image_filename": "sample_012_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_012_low_contrast.png",
+            "reference_text": "DOCUMENT INTELLIGENCE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_013",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_013.png",
+            "degraded_image_filename": "sample_013_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_013_low_contrast.png",
+            "reference_text": "TEXT RECOGNITION",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_014",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_014.png",
+            "degraded_image_filename": "sample_014_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_014_low_contrast.png",
+            "reference_text": "ACCURACY MATTERS",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_015",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_015.png",
+            "degraded_image_filename": "sample_015_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_015_low_contrast.png",
+            "reference_text": "BENCHMARK VERSION ONE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_016",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_016.png",
+            "degraded_image_filename": "sample_016_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_016_low_contrast.png",
+            "reference_text": "Optical character recognition is an important part of document intelligence. It allows computers to convert text inside images into\nmachine-readable information.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_017",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_017.png",
+            "degraded_image_filename": "sample_017_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_017_low_contrast.png",
+            "reference_text": "A document processing system may receive PDFs, scanned pages, and photographs. Each input can have different quality issues\nthat affect recognition.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_018",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_018.png",
+            "degraded_image_filename": "sample_018_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_018_low_contrast.png",
+            "reference_text": "A reliable OCR pipeline should preserve the original document. It should also record processing errors instead of silently ignoring\nfailed pages.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_019",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_019.png",
+            "degraded_image_filename": "sample_019_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_019_low_contrast.png",
+            "reference_text": "Benchmark datasets use reference text to measure recognition quality. The same samples should be used when comparing different\nOCR engines.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_020",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_020.png",
+            "degraded_image_filename": "sample_020_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_020_low_contrast.png",
+            "reference_text": "Character error rate and word error rate help describe recognition mistakes. However, benchmark results must always be interpreted\nin context.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_021",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_021.png",
+            "degraded_image_filename": "sample_021_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_021_low_contrast.png",
+            "reference_text": "Invoice No: 2026-1048 | Total: Rs. 12,450.75",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_022",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_022.png",
+            "degraded_image_filename": "sample_022_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_022_low_contrast.png",
+            "reference_text": "Date: 17/12/2026; Time: 11:30 AM.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_023",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_023.png",
+            "degraded_image_filename": "sample_023_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_023_low_contrast.png",
+            "reference_text": "Email: test.user@example.com",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_024",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_024.png",
+            "degraded_image_filename": "sample_024_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_024_low_contrast.png",
+            "reference_text": "Order #5821: 3 items, 2.5 kg, 100% verified.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_025",
+            "category": "low_contrast",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_025.png",
+            "degraded_image_filename": "sample_025_low_contrast.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_contrast\\sample_025_low_contrast.png",
+            "reference_text": "Values: 1234567890, 98.76, (45), +91-98765-43210",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.35
+            }
+        },
+        {
+            "sample_id": "sample_001",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_001.png",
+            "degraded_image_filename": "sample_001_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_001_gaussian_noise.png",
+            "reference_text": "Optical character recognition converts printed text into digital information.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_002",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_002.png",
+            "degraded_image_filename": "sample_002_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_002_gaussian_noise.png",
+            "reference_text": "SCRIBE AI is designed to process documents and extract readable content.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_003",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_003.png",
+            "degraded_image_filename": "sample_003_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_003_gaussian_noise.png",
+            "reference_text": "Accurate text recognition is important for reliable document analysis.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_004",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_004.png",
+            "degraded_image_filename": "sample_004_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_004_gaussian_noise.png",
+            "reference_text": "A computer can identify letters, numbers, and punctuation in an image.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_005",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_005.png",
+            "degraded_image_filename": "sample_005_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_005_gaussian_noise.png",
+            "reference_text": "The quality of an image can influence the final recognition result.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_006",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_006.png",
+            "degraded_image_filename": "sample_006_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_006_gaussian_noise.png",
+            "reference_text": "Document processing begins with file detection and validation.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_007",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_007.png",
+            "degraded_image_filename": "sample_007_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_007_gaussian_noise.png",
+            "reference_text": "Image preprocessing can improve the quality of scanned documents.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_008",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_008.png",
+            "degraded_image_filename": "sample_008_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_008_gaussian_noise.png",
+            "reference_text": "OCR engines return text and may also provide confidence scores.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_009",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_009.png",
+            "degraded_image_filename": "sample_009_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_009_gaussian_noise.png",
+            "reference_text": "A benchmark helps compare different recognition systems fairly.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_010",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_010.png",
+            "degraded_image_filename": "sample_010_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_010_gaussian_noise.png",
+            "reference_text": "Every experiment should record its settings and results.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_011",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_011.png",
+            "degraded_image_filename": "sample_011_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_011_gaussian_noise.png",
+            "reference_text": "SCRIBE AI",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_012",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_012.png",
+            "degraded_image_filename": "sample_012_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_012_gaussian_noise.png",
+            "reference_text": "DOCUMENT INTELLIGENCE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_013",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_013.png",
+            "degraded_image_filename": "sample_013_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_013_gaussian_noise.png",
+            "reference_text": "TEXT RECOGNITION",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_014",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_014.png",
+            "degraded_image_filename": "sample_014_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_014_gaussian_noise.png",
+            "reference_text": "ACCURACY MATTERS",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_015",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_015.png",
+            "degraded_image_filename": "sample_015_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_015_gaussian_noise.png",
+            "reference_text": "BENCHMARK VERSION ONE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_016",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_016.png",
+            "degraded_image_filename": "sample_016_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_016_gaussian_noise.png",
+            "reference_text": "Optical character recognition is an important part of document intelligence. It allows computers to convert text inside images into\nmachine-readable information.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_017",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_017.png",
+            "degraded_image_filename": "sample_017_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_017_gaussian_noise.png",
+            "reference_text": "A document processing system may receive PDFs, scanned pages, and photographs. Each input can have different quality issues\nthat affect recognition.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_018",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_018.png",
+            "degraded_image_filename": "sample_018_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_018_gaussian_noise.png",
+            "reference_text": "A reliable OCR pipeline should preserve the original document. It should also record processing errors instead of silently ignoring\nfailed pages.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_019",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_019.png",
+            "degraded_image_filename": "sample_019_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_019_gaussian_noise.png",
+            "reference_text": "Benchmark datasets use reference text to measure recognition quality. The same samples should be used when comparing different\nOCR engines.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_020",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_020.png",
+            "degraded_image_filename": "sample_020_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_020_gaussian_noise.png",
+            "reference_text": "Character error rate and word error rate help describe recognition mistakes. However, benchmark results must always be interpreted\nin context.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_021",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_021.png",
+            "degraded_image_filename": "sample_021_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_021_gaussian_noise.png",
+            "reference_text": "Invoice No: 2026-1048 | Total: Rs. 12,450.75",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_022",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_022.png",
+            "degraded_image_filename": "sample_022_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_022_gaussian_noise.png",
+            "reference_text": "Date: 17/12/2026; Time: 11:30 AM.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_023",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_023.png",
+            "degraded_image_filename": "sample_023_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_023_gaussian_noise.png",
+            "reference_text": "Email: test.user@example.com",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_024",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_024.png",
+            "degraded_image_filename": "sample_024_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_024_gaussian_noise.png",
+            "reference_text": "Order #5821: 3 items, 2.5 kg, 100% verified.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_025",
+            "category": "gaussian_noise",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_025.png",
+            "degraded_image_filename": "sample_025_gaussian_noise.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_noise\\sample_025_gaussian_noise.png",
+            "reference_text": "Values: 1234567890, 98.76, (45), +91-98765-43210",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "noise_sigma": 18
+            }
+        },
+        {
+            "sample_id": "sample_001",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_001.png",
+            "degraded_image_filename": "sample_001_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_001_gaussian_blur.png",
+            "reference_text": "Optical character recognition converts printed text into digital information.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_002",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_002.png",
+            "degraded_image_filename": "sample_002_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_002_gaussian_blur.png",
+            "reference_text": "SCRIBE AI is designed to process documents and extract readable content.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_003",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_003.png",
+            "degraded_image_filename": "sample_003_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_003_gaussian_blur.png",
+            "reference_text": "Accurate text recognition is important for reliable document analysis.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_004",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_004.png",
+            "degraded_image_filename": "sample_004_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_004_gaussian_blur.png",
+            "reference_text": "A computer can identify letters, numbers, and punctuation in an image.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_005",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_005.png",
+            "degraded_image_filename": "sample_005_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_005_gaussian_blur.png",
+            "reference_text": "The quality of an image can influence the final recognition result.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_006",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_006.png",
+            "degraded_image_filename": "sample_006_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_006_gaussian_blur.png",
+            "reference_text": "Document processing begins with file detection and validation.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_007",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_007.png",
+            "degraded_image_filename": "sample_007_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_007_gaussian_blur.png",
+            "reference_text": "Image preprocessing can improve the quality of scanned documents.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_008",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_008.png",
+            "degraded_image_filename": "sample_008_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_008_gaussian_blur.png",
+            "reference_text": "OCR engines return text and may also provide confidence scores.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_009",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_009.png",
+            "degraded_image_filename": "sample_009_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_009_gaussian_blur.png",
+            "reference_text": "A benchmark helps compare different recognition systems fairly.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_010",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_010.png",
+            "degraded_image_filename": "sample_010_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_010_gaussian_blur.png",
+            "reference_text": "Every experiment should record its settings and results.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_011",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_011.png",
+            "degraded_image_filename": "sample_011_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_011_gaussian_blur.png",
+            "reference_text": "SCRIBE AI",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_012",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_012.png",
+            "degraded_image_filename": "sample_012_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_012_gaussian_blur.png",
+            "reference_text": "DOCUMENT INTELLIGENCE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_013",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_013.png",
+            "degraded_image_filename": "sample_013_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_013_gaussian_blur.png",
+            "reference_text": "TEXT RECOGNITION",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_014",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_014.png",
+            "degraded_image_filename": "sample_014_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_014_gaussian_blur.png",
+            "reference_text": "ACCURACY MATTERS",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_015",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_015.png",
+            "degraded_image_filename": "sample_015_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_015_gaussian_blur.png",
+            "reference_text": "BENCHMARK VERSION ONE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_016",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_016.png",
+            "degraded_image_filename": "sample_016_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_016_gaussian_blur.png",
+            "reference_text": "Optical character recognition is an important part of document intelligence. It allows computers to convert text inside images into\nmachine-readable information.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_017",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_017.png",
+            "degraded_image_filename": "sample_017_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_017_gaussian_blur.png",
+            "reference_text": "A document processing system may receive PDFs, scanned pages, and photographs. Each input can have different quality issues\nthat affect recognition.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_018",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_018.png",
+            "degraded_image_filename": "sample_018_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_018_gaussian_blur.png",
+            "reference_text": "A reliable OCR pipeline should preserve the original document. It should also record processing errors instead of silently ignoring\nfailed pages.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_019",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_019.png",
+            "degraded_image_filename": "sample_019_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_019_gaussian_blur.png",
+            "reference_text": "Benchmark datasets use reference text to measure recognition quality. The same samples should be used when comparing different\nOCR engines.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_020",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_020.png",
+            "degraded_image_filename": "sample_020_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_020_gaussian_blur.png",
+            "reference_text": "Character error rate and word error rate help describe recognition mistakes. However, benchmark results must always be interpreted\nin context.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_021",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_021.png",
+            "degraded_image_filename": "sample_021_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_021_gaussian_blur.png",
+            "reference_text": "Invoice No: 2026-1048 | Total: Rs. 12,450.75",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_022",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_022.png",
+            "degraded_image_filename": "sample_022_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_022_gaussian_blur.png",
+            "reference_text": "Date: 17/12/2026; Time: 11:30 AM.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_023",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_023.png",
+            "degraded_image_filename": "sample_023_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_023_gaussian_blur.png",
+            "reference_text": "Email: test.user@example.com",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_024",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_024.png",
+            "degraded_image_filename": "sample_024_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_024_gaussian_blur.png",
+            "reference_text": "Order #5821: 3 items, 2.5 kg, 100% verified.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_025",
+            "category": "gaussian_blur",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_025.png",
+            "degraded_image_filename": "sample_025_gaussian_blur.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\gaussian_blur\\sample_025_gaussian_blur.png",
+            "reference_text": "Values: 1234567890, 98.76, (45), +91-98765-43210",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "blur_radius": 1.2
+            }
+        },
+        {
+            "sample_id": "sample_001",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_001.png",
+            "degraded_image_filename": "sample_001_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_001_low_resolution.png",
+            "reference_text": "Optical character recognition converts printed text into digital information.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_002",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_002.png",
+            "degraded_image_filename": "sample_002_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_002_low_resolution.png",
+            "reference_text": "SCRIBE AI is designed to process documents and extract readable content.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_003",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_003.png",
+            "degraded_image_filename": "sample_003_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_003_low_resolution.png",
+            "reference_text": "Accurate text recognition is important for reliable document analysis.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_004",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_004.png",
+            "degraded_image_filename": "sample_004_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_004_low_resolution.png",
+            "reference_text": "A computer can identify letters, numbers, and punctuation in an image.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_005",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_005.png",
+            "degraded_image_filename": "sample_005_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_005_low_resolution.png",
+            "reference_text": "The quality of an image can influence the final recognition result.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_006",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_006.png",
+            "degraded_image_filename": "sample_006_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_006_low_resolution.png",
+            "reference_text": "Document processing begins with file detection and validation.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_007",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_007.png",
+            "degraded_image_filename": "sample_007_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_007_low_resolution.png",
+            "reference_text": "Image preprocessing can improve the quality of scanned documents.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_008",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_008.png",
+            "degraded_image_filename": "sample_008_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_008_low_resolution.png",
+            "reference_text": "OCR engines return text and may also provide confidence scores.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_009",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_009.png",
+            "degraded_image_filename": "sample_009_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_009_low_resolution.png",
+            "reference_text": "A benchmark helps compare different recognition systems fairly.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_010",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_010.png",
+            "degraded_image_filename": "sample_010_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_010_low_resolution.png",
+            "reference_text": "Every experiment should record its settings and results.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_011",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_011.png",
+            "degraded_image_filename": "sample_011_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_011_low_resolution.png",
+            "reference_text": "SCRIBE AI",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_012",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_012.png",
+            "degraded_image_filename": "sample_012_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_012_low_resolution.png",
+            "reference_text": "DOCUMENT INTELLIGENCE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_013",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_013.png",
+            "degraded_image_filename": "sample_013_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_013_low_resolution.png",
+            "reference_text": "TEXT RECOGNITION",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_014",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_014.png",
+            "degraded_image_filename": "sample_014_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_014_low_resolution.png",
+            "reference_text": "ACCURACY MATTERS",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_015",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_015.png",
+            "degraded_image_filename": "sample_015_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_015_low_resolution.png",
+            "reference_text": "BENCHMARK VERSION ONE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_016",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_016.png",
+            "degraded_image_filename": "sample_016_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_016_low_resolution.png",
+            "reference_text": "Optical character recognition is an important part of document intelligence. It allows computers to convert text inside images into\nmachine-readable information.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_017",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_017.png",
+            "degraded_image_filename": "sample_017_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_017_low_resolution.png",
+            "reference_text": "A document processing system may receive PDFs, scanned pages, and photographs. Each input can have different quality issues\nthat affect recognition.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_018",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_018.png",
+            "degraded_image_filename": "sample_018_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_018_low_resolution.png",
+            "reference_text": "A reliable OCR pipeline should preserve the original document. It should also record processing errors instead of silently ignoring\nfailed pages.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_019",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_019.png",
+            "degraded_image_filename": "sample_019_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_019_low_resolution.png",
+            "reference_text": "Benchmark datasets use reference text to measure recognition quality. The same samples should be used when comparing different\nOCR engines.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_020",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_020.png",
+            "degraded_image_filename": "sample_020_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_020_low_resolution.png",
+            "reference_text": "Character error rate and word error rate help describe recognition mistakes. However, benchmark results must always be interpreted\nin context.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_021",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_021.png",
+            "degraded_image_filename": "sample_021_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_021_low_resolution.png",
+            "reference_text": "Invoice No: 2026-1048 | Total: Rs. 12,450.75",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_022",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_022.png",
+            "degraded_image_filename": "sample_022_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_022_low_resolution.png",
+            "reference_text": "Date: 17/12/2026; Time: 11:30 AM.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_023",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_023.png",
+            "degraded_image_filename": "sample_023_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_023_low_resolution.png",
+            "reference_text": "Email: test.user@example.com",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_024",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_024.png",
+            "degraded_image_filename": "sample_024_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_024_low_resolution.png",
+            "reference_text": "Order #5821: 3 items, 2.5 kg, 100% verified.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_025",
+            "category": "low_resolution",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_025.png",
+            "degraded_image_filename": "sample_025_low_resolution.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\low_resolution\\sample_025_low_resolution.png",
+            "reference_text": "Values: 1234567890, 98.76, (45), +91-98765-43210",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "scale_factor": 0.35,
+                "resampling": "LANCZOS"
+            }
+        },
+        {
+            "sample_id": "sample_001",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_001.png",
+            "degraded_image_filename": "sample_001_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_001_combined.png",
+            "reference_text": "Optical character recognition converts printed text into digital information.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_002",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_002.png",
+            "degraded_image_filename": "sample_002_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_002_combined.png",
+            "reference_text": "SCRIBE AI is designed to process documents and extract readable content.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_003",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_003.png",
+            "degraded_image_filename": "sample_003_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_003_combined.png",
+            "reference_text": "Accurate text recognition is important for reliable document analysis.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_004",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_004.png",
+            "degraded_image_filename": "sample_004_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_004_combined.png",
+            "reference_text": "A computer can identify letters, numbers, and punctuation in an image.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_005",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_005.png",
+            "degraded_image_filename": "sample_005_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_005_combined.png",
+            "reference_text": "The quality of an image can influence the final recognition result.",
+            "width": 1800,
+            "height": 152,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_006",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_006.png",
+            "degraded_image_filename": "sample_006_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_006_combined.png",
+            "reference_text": "Document processing begins with file detection and validation.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_007",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_007.png",
+            "degraded_image_filename": "sample_007_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_007_combined.png",
+            "reference_text": "Image preprocessing can improve the quality of scanned documents.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_008",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_008.png",
+            "degraded_image_filename": "sample_008_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_008_combined.png",
+            "reference_text": "OCR engines return text and may also provide confidence scores.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_009",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_009.png",
+            "degraded_image_filename": "sample_009_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_009_combined.png",
+            "reference_text": "A benchmark helps compare different recognition systems fairly.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_010",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_010.png",
+            "degraded_image_filename": "sample_010_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_010_combined.png",
+            "reference_text": "Every experiment should record its settings and results.",
+            "width": 1800,
+            "height": 164,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_011",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_011.png",
+            "degraded_image_filename": "sample_011_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_011_combined.png",
+            "reference_text": "SCRIBE AI",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_012",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_012.png",
+            "degraded_image_filename": "sample_012_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_012_combined.png",
+            "reference_text": "DOCUMENT INTELLIGENCE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_013",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_013.png",
+            "degraded_image_filename": "sample_013_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_013_combined.png",
+            "reference_text": "TEXT RECOGNITION",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_014",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_014.png",
+            "degraded_image_filename": "sample_014_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_014_combined.png",
+            "reference_text": "ACCURACY MATTERS",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_015",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_015.png",
+            "degraded_image_filename": "sample_015_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_015_combined.png",
+            "reference_text": "BENCHMARK VERSION ONE",
+            "width": 1800,
+            "height": 187,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_016",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_016.png",
+            "degraded_image_filename": "sample_016_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_016_combined.png",
+            "reference_text": "Optical character recognition is an important part of document intelligence. It allows computers to convert text inside images into\nmachine-readable information.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_017",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_017.png",
+            "degraded_image_filename": "sample_017_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_017_combined.png",
+            "reference_text": "A document processing system may receive PDFs, scanned pages, and photographs. Each input can have different quality issues\nthat affect recognition.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_018",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_018.png",
+            "degraded_image_filename": "sample_018_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_018_combined.png",
+            "reference_text": "A reliable OCR pipeline should preserve the original document. It should also record processing errors instead of silently ignoring\nfailed pages.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_019",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_019.png",
+            "degraded_image_filename": "sample_019_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_019_combined.png",
+            "reference_text": "Benchmark datasets use reference text to measure recognition quality. The same samples should be used when comparing different\nOCR engines.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_020",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_020.png",
+            "degraded_image_filename": "sample_020_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_020_combined.png",
+            "reference_text": "Character error rate and word error rate help describe recognition mistakes. However, benchmark results must always be interpreted\nin context.",
+            "width": 1800,
+            "height": 208,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_021",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_021.png",
+            "degraded_image_filename": "sample_021_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_021_combined.png",
+            "reference_text": "Invoice No: 2026-1048 | Total: Rs. 12,450.75",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_022",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_022.png",
+            "degraded_image_filename": "sample_022_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_022_combined.png",
+            "reference_text": "Date: 17/12/2026; Time: 11:30 AM.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_023",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_023.png",
+            "degraded_image_filename": "sample_023_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_023_combined.png",
+            "reference_text": "Email: test.user@example.com",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_024",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_024.png",
+            "degraded_image_filename": "sample_024_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_024_combined.png",
+            "reference_text": "Order #5821: 3 items, 2.5 kg, 100% verified.",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        },
+        {
+            "sample_id": "sample_025",
+            "category": "combined",
+            "source_image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_025.png",
+            "degraded_image_filename": "sample_025_combined.png",
+            "degraded_image_path": "data\\experiments\\ocr_benchmark_v2\\degraded\\combined\\sample_025_combined.png",
+            "reference_text": "Values: 1234567890, 98.76, (45), +91-98765-43210",
+            "width": 1800,
+            "height": 168,
+            "settings": {
+                "contrast_factor": 0.45,
+                "noise_sigma": 12,
+                "blur_radius": 0.7,
+                "scale_factor": 0.5
+            }
+        }
+    ]
+}
