@@ -1,25 +1,21 @@
-
-# Known Issues and Limitations
+# Known Issues
 
 ## Current Limitations
 
-1. OCR and handwriting recognition have not yet been implemented.
-2. DOCX headers and footers are not currently extracted.
-3. PPTX speaker notes and embedded images are not currently extracted.
-4. PDF pages without extractable text require future OCR processing.
-5. Image quality measurements are indicators, not definitive recognition-quality scores.
+### OCR
+- Tesseract is currently the only implemented OCR engine.
+- OCR has been evaluated only on a small synthetic dataset of 25 clean Arial images.
+- Real-world scanned documents, photographs, and handwriting have not yet been evaluated.
+- Handwriting recognition is not implemented.
+- Recognition accuracy may vary with image quality, font, layout, resolution, and language.
+- High OCR confidence does not guarantee that recognized text is correct.
+- Only English (`eng`) and orientation/script detection (`osd`) are currently available through the configured Tesseract installation.
 
-## Environment Notes
+### Document Extraction
+- DOCX headers and footers are not currently extracted.
+- PPTX speaker notes and text embedded inside images are not currently extracted.
+- PDF pages without extractable text are marked as requiring OCR.
+- Image quality analysis provides indicators, not a guarantee of OCR readability.
 
-- PyMuPDF could not be used in the current Windows environment because its native module was blocked by an application-control policy.
-- PDF processing currently uses pypdf.
-
-## Issue Tracking
-
-For every new issue, record:
-- Reproduction steps
-- Expected behavior
-- Actual behavior
-- Root cause
-- Fix
-- Verification tests
+### Environment
+- PyMuPDF (`fitz`) is unavailable in the current Windows environment due to application-control restrictions. PDF processing uses `pypdf` instead.

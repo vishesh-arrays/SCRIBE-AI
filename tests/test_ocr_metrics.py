@@ -4,7 +4,8 @@ import unittest
 from src.evaluation.ocr_metrics import (
     character_error_rate,
     word_error_rate,
-    evaluate_ocr
+    evaluate_ocr,
+    evaluate_ocr_corpus
 )
 
 
@@ -100,3 +101,61 @@ class TestOCRMetrics(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class TestEvaluateOCRCorpus(unittest.TestCase):
+    def test_whitespace_only_reference(self):
+        with self.assertRaises(ValueError):
+            evaluate_ocr_corpus(["   "], ["HELLO"])
+            
+    def test_perfect_corpus(self):
+        references = ["HELLO WORLD", "SCRIBE AI"]
+        hypotheses = ["HELLO WORLD", "SCRIBE AI"]
+
+        result = evaluate_ocr_corpus(references, hypotheses)
+
+        self.assertEqual(result["cer"], 0.0)
+        self.assertEqual(result["wer"], 0.0)
+
+    def test_corpus_character_error_rate(self):
+        references = ["HELLO", "WORLD"]
+        hypotheses = ["HELXO", "WORXD"]
+
+        result = evaluate_ocr_corpus(references, hypotheses)
+
+        self.assertAlmostEqual(result["cer"], 0.2)
+
+    def test_corpus_word_error_rate(self):
+        references = ["HELLO WORLD", "SCRIBE AI"]
+        hypotheses = ["HELXO WORLD", "SCRIBE Al"]
+
+        result = evaluate_ocr_corpus(references, hypotheses)
+
+        self.assertAlmostEqual(result["wer"], 0.5)
+
+    def test_empty_hypothesis(self):
+        references = ["HELLO"]
+        hypotheses = [""]
+
+        result = evaluate_ocr_corpus(references, hypotheses)
+
+        self.assertEqual(result["cer"], 1.0)
+        self.assertEqual(result["wer"], 1.0)
+
+    def test_mismatched_list_lengths(self):
+        with self.assertRaises(ValueError):
+            evaluate_ocr_corpus(
+                ["HELLO", "WORLD"],
+                ["HELLO"]
+            )
+
+    def test_empty_reference_list(self):
+        with self.assertRaises(ValueError):
+            evaluate_ocr_corpus([], [])
+
+    def test_invalid_input_type(self):
+        with self.assertRaises(TypeError):
+            evaluate_ocr_corpus("HELLO", ["HELLO"])
+
+    def test_empty_reference_text(self):
+        with self.assertRaises(ValueError):
+            evaluate_ocr_corpus([""], ["HELLO"])

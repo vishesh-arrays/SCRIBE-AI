@@ -1,0 +1,261 @@
+{
+    "dataset_name": "SCRIBE AI OCR Benchmark",
+    "dataset_version": "1.0",
+    "dataset_type": "controlled_synthetic",
+    "font": "Arial",
+    "font_path": "C:\\Windows\\Fonts\\arial.ttf",
+    "image_width": 1800,
+    "total_samples": 25,
+    "samples": [
+        {
+            "sample_id": "sample_001",
+            "category": "small_printed",
+            "font_size": 20,
+            "image_filename": "sample_001.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_001.png",
+            "reference_text": "Optical character recognition converts printed text into digital information.",
+            "image_width": 1800,
+            "image_height": 152
+        },
+        {
+            "sample_id": "sample_002",
+            "category": "small_printed",
+            "font_size": 20,
+            "image_filename": "sample_002.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_002.png",
+            "reference_text": "SCRIBE AI is designed to process documents and extract readable content.",
+            "image_width": 1800,
+            "image_height": 152
+        },
+        {
+            "sample_id": "sample_003",
+            "category": "small_printed",
+            "font_size": 20,
+            "image_filename": "sample_003.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_003.png",
+            "reference_text": "Accurate text recognition is important for reliable document analysis.",
+            "image_width": 1800,
+            "image_height": 152
+        },
+        {
+            "sample_id": "sample_004",
+            "category": "small_printed",
+            "font_size": 20,
+            "image_filename": "sample_004.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_004.png",
+            "reference_text": "A computer can identify letters, numbers, and punctuation in an image.",
+            "image_width": 1800,
+            "image_height": 152
+        },
+        {
+            "sample_id": "sample_005",
+            "category": "small_printed",
+            "font_size": 20,
+            "image_filename": "sample_005.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_005.png",
+            "reference_text": "The quality of an image can influence the final recognition result.",
+            "image_width": 1800,
+            "image_height": 152
+        },
+        {
+            "sample_id": "sample_006",
+            "category": "medium_printed",
+            "font_size": 28,
+            "image_filename": "sample_006.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_006.png",
+            "reference_text": "Document processing begins with file detection and validation.",
+            "image_width": 1800,
+            "image_height": 164
+        },
+        {
+            "sample_id": "sample_007",
+            "category": "medium_printed",
+            "font_size": 28,
+            "image_filename": "sample_007.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_007.png",
+            "reference_text": "Image preprocessing can improve the quality of scanned documents.",
+            "image_width": 1800,
+            "image_height": 164
+        },
+        {
+            "sample_id": "sample_008",
+            "category": "medium_printed",
+            "font_size": 28,
+            "image_filename": "sample_008.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_008.png",
+            "reference_text": "OCR engines return text and may also provide confidence scores.",
+            "image_width": 1800,
+            "image_height": 164
+        },
+        {
+            "sample_id": "sample_009",
+            "category": "medium_printed",
+            "font_size": 28,
+            "image_filename": "sample_009.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_009.png",
+            "reference_text": "A benchmark helps compare different recognition systems fairly.",
+            "image_width": 1800,
+            "image_height": 164
+        },
+        {
+            "sample_id": "sample_010",
+            "category": "medium_printed",
+            "font_size": 28,
+            "image_filename": "sample_010.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_010.png",
+            "reference_text": "Every experiment should record its settings and results.",
+            "image_width": 1800,
+            "image_height": 164
+        },
+        {
+            "sample_id": "sample_011",
+            "category": "large_printed",
+            "font_size": 42,
+            "image_filename": "sample_011.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_011.png",
+            "reference_text": "SCRIBE AI",
+            "image_width": 1800,
+            "image_height": 187
+        },
+        {
+            "sample_id": "sample_012",
+            "category": "large_printed",
+            "font_size": 42,
+            "image_filename": "sample_012.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_012.png",
+            "reference_text": "DOCUMENT INTELLIGENCE",
+            "image_width": 1800,
+            "image_height": 187
+        },
+        {
+            "sample_id": "sample_013",
+            "category": "large_printed",
+            "font_size": 42,
+            "image_filename": "sample_013.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_013.png",
+            "reference_text": "TEXT RECOGNITION",
+            "image_width": 1800,
+            "image_height": 187
+        },
+        {
+            "sample_id": "sample_014",
+            "category": "large_printed",
+            "font_size": 42,
+            "image_filename": "sample_014.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_014.png",
+            "reference_text": "ACCURACY MATTERS",
+            "image_width": 1800,
+            "image_height": 187
+        },
+        {
+            "sample_id": "sample_015",
+            "category": "large_printed",
+            "font_size": 42,
+            "image_filename": "sample_015.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_015.png",
+            "reference_text": "BENCHMARK VERSION ONE",
+            "image_width": 1800,
+            "image_height": 187
+        },
+        {
+            "sample_id": "sample_016",
+            "category": "multiline_paragraph",
+            "font_size": 28,
+            "image_filename": "sample_016.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_016.png",
+            "reference_text": "Optical character recognition is an important part of document intelligence. It allows computers to convert text inside images into\nmachine-readable information.",
+            "image_width": 1800,
+            "image_height": 208
+        },
+        {
+            "sample_id": "sample_017",
+            "category": "multiline_paragraph",
+            "font_size": 28,
+            "image_filename": "sample_017.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_017.png",
+            "reference_text": "A document processing system may receive PDFs, scanned pages, and photographs. Each input can have different quality issues\nthat affect recognition.",
+            "image_width": 1800,
+            "image_height": 208
+        },
+        {
+            "sample_id": "sample_018",
+            "category": "multiline_paragraph",
+            "font_size": 28,
+            "image_filename": "sample_018.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_018.png",
+            "reference_text": "A reliable OCR pipeline should preserve the original document. It should also record processing errors instead of silently ignoring\nfailed pages.",
+            "image_width": 1800,
+            "image_height": 208
+        },
+        {
+            "sample_id": "sample_019",
+            "category": "multiline_paragraph",
+            "font_size": 28,
+            "image_filename": "sample_019.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_019.png",
+            "reference_text": "Benchmark datasets use reference text to measure recognition quality. The same samples should be used when comparing different\nOCR engines.",
+            "image_width": 1800,
+            "image_height": 208
+        },
+        {
+            "sample_id": "sample_020",
+            "category": "multiline_paragraph",
+            "font_size": 28,
+            "image_filename": "sample_020.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_020.png",
+            "reference_text": "Character error rate and word error rate help describe recognition mistakes. However, benchmark results must always be interpreted\nin context.",
+            "image_width": 1800,
+            "image_height": 208
+        },
+        {
+            "sample_id": "sample_021",
+            "category": "numbers_punctuation",
+            "font_size": 30,
+            "image_filename": "sample_021.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_021.png",
+            "reference_text": "Invoice No: 2026-1048 | Total: Rs. 12,450.75",
+            "image_width": 1800,
+            "image_height": 168
+        },
+        {
+            "sample_id": "sample_022",
+            "category": "numbers_punctuation",
+            "font_size": 30,
+            "image_filename": "sample_022.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_022.png",
+            "reference_text": "Date: 17/12/2026; Time: 11:30 AM.",
+            "image_width": 1800,
+            "image_height": 168
+        },
+        {
+            "sample_id": "sample_023",
+            "category": "numbers_punctuation",
+            "font_size": 30,
+            "image_filename": "sample_023.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_023.png",
+            "reference_text": "Email: test.user@example.com",
+            "image_width": 1800,
+            "image_height": 168
+        },
+        {
+            "sample_id": "sample_024",
+            "category": "numbers_punctuation",
+            "font_size": 30,
+            "image_filename": "sample_024.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_024.png",
+            "reference_text": "Order #5821: 3 items, 2.5 kg, 100% verified.",
+            "image_width": 1800,
+            "image_height": 168
+        },
+        {
+            "sample_id": "sample_025",
+            "category": "numbers_punctuation",
+            "font_size": 30,
+            "image_filename": "sample_025.png",
+            "image_path": "data\\experiments\\ocr_benchmark_v1\\images\\sample_025.png",
+            "reference_text": "Values: 1234567890, 98.76, (45), +91-98765-43210",
+            "image_width": 1800,
+            "image_height": 168
+        }
+    ]
+}

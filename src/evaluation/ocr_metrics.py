@@ -93,3 +93,63 @@ def evaluate_ocr(reference: str, hypothesis: str) -> dict:
         "cer": character_error_rate(reference, hypothesis),
         "wer": word_error_rate(reference, hypothesis)
     }
+
+def evaluate_ocr_corpus(
+    references: list[str],
+    hypotheses: list[str]
+) -> dict:
+    """
+    Calculate corpus-level CER and WER across multiple OCR samples.
+
+    Each reference is compared with its corresponding hypothesis.
+    """
+    if not isinstance(references, list):
+        raise TypeError("references must be a list.")
+
+    if not isinstance(hypotheses, list):
+        raise TypeError("hypotheses must be a list.")
+
+    if len(references) != len(hypotheses):
+        raise ValueError(
+            "References and hypotheses must have equal lengths."
+        )
+
+    if not references:
+        raise ValueError("At least one sample is required.")
+
+    total_character_errors = 0
+    total_reference_characters = 0
+
+    total_word_errors = 0
+    total_reference_words = 0
+
+    for reference, hypothesis in zip(references, hypotheses):
+        _validate_inputs(reference, hypothesis)
+        if not reference.split():
+            raise ValueError(
+                "Reference text must contain at least one word."
+            )
+        reference_characters = list(reference)
+        hypothesis_characters = list(hypothesis)
+
+        reference_words = reference.split()
+        hypothesis_words = hypothesis.split()
+
+        total_character_errors += _edit_distance(
+            reference_characters,
+            hypothesis_characters
+        )
+
+        total_reference_characters += len(reference_characters)
+
+        total_word_errors += _edit_distance(
+            reference_words,
+            hypothesis_words
+        )
+
+        total_reference_words += len(reference_words)
+
+    return {
+        "cer": total_character_errors / total_reference_characters,
+        "wer": total_word_errors / total_reference_words
+    }
