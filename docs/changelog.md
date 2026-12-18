@@ -1,55 +1,55 @@
-
 # Changelog
-## 0.3.0 — OCR foundation and benchmark v1
+
+## 0.4.0 — OCR Experiments and Image Enhancement
 
 ### Added
-- Structured OCR result models with success, partial, and failed statuses.
-- Abstract OCR engine interface for replaceable OCR backends.
-- Tesseract OCR adapter with text, word-level confidence, and bounding-box extraction.
-- OCR pipeline with structured error handling.
-- Character Error Rate (CER) and Word Error Rate (WER) evaluation.
-- Corpus-level OCR evaluation across multiple samples.
-- Synthetic OCR benchmark dataset v1 containing 25 images across five categories.
-- Benchmark runner with overall and category-wise metrics.
-- CSV export of individual OCR sample results.
+- Synthetic OCR degradation benchmark v2 with 125 images.
+- Low-contrast, noise, blur, low-resolution and combined degradation categories.
+- Image enhancement experiments covering contrast, denoising, sharpening and upscaling.
+- Enhancement result analysis and reporting.
+- Real-world handwritten document evaluation workflow.
+- Dataset extraction and validation utilities.
 
-### Benchmark results
-- 25 samples processed successfully.
+### Findings
+- No fixed enhancement method consistently improved OCR performance.
+- The original images performed best overall in the synthetic enhancement experiment.
+- Initial handwritten document testing demonstrated the limitations of general-purpose Tesseract OCR for handwriting.
+- Initial seven-page handwritten document evaluation was conducted using Tesseract.
+- The first evaluated page produced CER of 91.56% and WER of 98.45%.
+- These results are specific to one handwritten sample and are not general performance estimates.
+
+## 0.3.0 — OCR Foundation and Benchmark v1
+
+### Added
+- Structured OCR result models.
+- Abstract OCR engine interface.
+- Tesseract OCR adapter.
+- OCR pipeline with structured error handling.
+- Character Error Rate (CER) and Word Error Rate (WER).
+- Corpus-level OCR evaluation.
+- Synthetic OCR benchmark v1 with 25 images.
+- Benchmark runner and CSV export.
+
+### Benchmark Results
+- 25 samples processed.
 - 0 OCR execution failures.
 - Mean sample CER: 0.5000%.
 - Mean sample WER: 2.3636%.
 - Corpus CER: 0.1190%.
 - Corpus WER: 0.8511%.
 
-### Validation
-- Full regression suite: 169 tests passed.
-
 ### Limitations
 - Benchmark uses clean, synthetic Arial images.
-- Real-world scanned documents and handwriting have not yet been evaluated.
-- OCR accuracy must not be generalized from this dataset alone.
-## 0.2.0 - Ingestion and preprocessing foundation
+- Results cannot be generalized to handwriting or real-world documents.
+
+## 0.2.0 — Ingestion and Preprocessing Foundation
 
 ### Added
-- File detection for supported document formats.
-- File validation.
+- File detection and validation.
 - PDF, image, DOCX, PPTX and TXT loading.
 - Structured document representation.
 - Document ingestion pipeline.
 - SQLite document registry.
-- Ingestion service.
-- Image property analysis.
-- EXIF orientation analysis.
-- Image normalization.
-- Image preprocessing pipeline.
+- Image analysis and EXIF orientation analysis.
+- Image normalization and preprocessing pipeline.
 - Unit tests for implemented modules.
-
-### Verification
-- Full test suite: 119 tests passed.
-- Image-related tests: 35 tests passed.
-- All eight EXIF orientation values tested.
-
-### Next
-- OCR adapter architecture.
-- Printed-text recognition baseline.
-- Handwriting recognition benchmarking.

@@ -1,14 +1,30 @@
 # Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 
 # Virtual environments
 venv/
 .venv/
+env/
 
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
+*.pem
+*.key
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checking and linting
+.mypy_cache/
+.pyright/
+.ruff_cache/
 
 # Local databases
 database/*.db
@@ -22,3 +38,20 @@ logs/*.log
 data/**
 !data/**/
 !data/**/.gitkeep
+
+# Generated experiment outputs
+experiments/**/results/
+experiments/**/outputs/
+experiments/**/generated/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+
+*.sqlite
+*.sqlite3

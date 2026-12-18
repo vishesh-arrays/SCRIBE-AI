@@ -2,3 +2,4 @@ pypdf
 Pillow
 python-docx
 python-pptx
+pytesseract
