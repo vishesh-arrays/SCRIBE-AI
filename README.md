@@ -1,4 +1,3 @@
-
 # SCRIBE AI
 
 SCRIBE AI is an open-source document intelligence project focused on document ingestion, image preprocessing, OCR evaluation, and eventually handwritten text recognition.
@@ -45,8 +44,8 @@ The long-term goal is to convert printed documents and handwritten notes into st
 ### 1. Clone the repository
 
 ```powershell
-git clone <repository-url>
-cd SCRIBE_AI
+git clone https://github.com/vishesh-arrays/SCRIBE-AI.git
+cd SCRIBE-AI
 ```
 
 ### 2. Install Python dependencies
@@ -69,7 +68,7 @@ After installation, ensure that the Tesseract executable path is correctly confi
 python main.py
 ```
 
-Note: The current entry point is a project initialization placeholder, not yet a complete graphical OCR application.
+**Note:** The current entry point is a project initialization placeholder, not yet a complete graphical OCR application.
 
 ## Running Tests
 
@@ -108,6 +107,12 @@ Experimental datasets and generated outputs are not included in the repository b
 4. Experiment with CRNN-based handwriting recognition.
 5. Integrate handwriting recognition into the document pipeline.
 6. Develop searchable document intelligence features.
+
+## Contributing
+
+Contributions, suggestions, bug reports, and ideas are welcome.
+
+If you find an issue or have an improvement in mind, please open a GitHub issue to discuss it.
 
 ## Project Status
 
